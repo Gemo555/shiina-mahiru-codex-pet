@@ -2,6 +2,30 @@
 
 一个可直接安装到 Codex Desktop 的 V2 自定义动画桌宠。角色基于浅金长发、熊耳耳机、格纹服装与蓝绿色抱枕的统一视觉设定，包含待机、拖动行走、任务状态动画和 16 方向注视。
 
+<p align="center">
+  <img src="docs/qa/idle.gif" width="190" alt="椎名真昼待机动画">
+</p>
+
+## 动画预览
+
+| 向左拖动 | 向右拖动 | 挥手互动 |
+|:---:|:---:|:---:|
+| <img src="docs/qa/running-left.gif" width="180" alt="向左走路动画"> | <img src="docs/qa/running-right.gif" width="180" alt="向右走路动画"> | <img src="docs/qa/waving.gif" width="180" alt="挥手动画"> |
+
+<details>
+<summary><strong>展开查看完整 8×11 动画图集</strong></summary>
+
+![Codex V2 完整动画图集](docs/qa/animation-contact-sheet.png)
+
+</details>
+
+<details>
+<summary><strong>展开查看 16 方向注视</strong></summary>
+
+![椎名真昼 16 方向注视](docs/qa/look-directions.png)
+
+</details>
+
 ## 功能
 
 - 待机呼吸、眨眼与轻微身体起伏
